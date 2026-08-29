@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "704270672582",
+    "project_id": "fasaldirect-sih",
+    "storage_bucket": "fasaldirect-sih.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704270672582:android:66e71e801e5f34ec2aadc7",
+        "android_client_info": {
+          "package_name": "com.example.fasaldirect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5zaEK1aCAqFep007s9ctqs-yFoYmOWy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
